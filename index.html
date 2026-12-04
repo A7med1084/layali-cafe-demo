@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<script>if("scrollRestoration" in history){history.scrollRestoration="manual";}</script>
 <title>كافيه ليالي | قهوة مختصة وحلويات شرقية — مدينة نصر</title>
 <meta name="description" content="كافيه ليالي — قهوة مختصة وحلويات شرقية في قلب مدينة نصر. اطلب واتساب أو زورنا يوميًا من ٨ صباحًا حتى ١٢ منتصف الليل.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,30 +21,27 @@
 <!-- ===== Header ===== -->
 <header class="header" id="top">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="كافيه ليالي">
+    <a class="brand" href="#hero" aria-label="كافيه ليالي">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M4 8h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8z"/><path d="M7 2v2M11 2v2"/></svg>
       </span>
       <span class="brand-name">كافيه <em>ليالي</em></span>
     </a>
-    <nav class="nav" id="mainNav" aria-label="التنقل الرئيسي">
-      <a href="#hero">الرئيسية</a>
-      <a href="#menu">المنيو</a>
-      <a href="#gallery">معرض الصور</a>
-      <a href="#reviews">آراء عملائنا</a>
-      <a href="#contact">تواصل معنا</a>
-    </nav>
     <div class="header-actions">
-      <a class="btn btn-whatsapp btn-sm" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-        اطلب واتساب
-      </a>
+      <a class="lang-switch" href="en.html" dir="ltr">English</a>
       <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
+<nav class="nav" id="mainNav" aria-label="التنقل الرئيسي">
+      <a href="#hero">الرئيسية</a>
+      <a href="#menu">المنيو</a>
+      <a href="#gallery">معرض الصور</a>
+      <a href="#reviews">آراء عملائنا</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
 
 <!-- ===== Hero ===== -->
 <section class="hero" id="hero">
@@ -46,7 +49,7 @@
     <div class="hero-text reveal">
       <span class="hero-badge">قهوة مختصة · مدينة نصر</span>
       <h1>لياليك أحلى<br>مع فنجان <span class="accent">ليالي</span></h1>
-      <p class="hero-sub">قهوة مختصة تُحمَّص طازجة كل يوم، وحلويات شرقية على أصولها — في أجواء هادية تنفع للشغل والمذاكرة والقعدات الحلوة.</p>
+      <p class="hero-quote" dir="rtl">فنجان قهوة<br>على مزاجك<br>وليلة هادية<br>في ليالي</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#menu">شوف المنيو</a>
         <a class="btn btn-whatsapp" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener">
@@ -102,62 +105,17 @@
 <!-- ===== Menu ===== -->
 <section class="section menu-section" id="menu">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="section-tag">المنيو</span>
-      <h2>منيو <span class="accent">ليالي</span></h2>
-      <p>كل الأسعار بالجنيه المصري وتشمل الضريبة.</p>
+    <div class="section-head">
+      <span class="section-tag"><span class="tag-text">المنيو</span></span>
+      <h2>منيو ليالي</h2>
+      <p>مشروبات وحلويات وفطار — بالأسعار</p>
     </div>
-
-    <div class="menu-tabs reveal" role="tablist" aria-label="أقسام المنيو">
-      <button class="tab active" role="tab" aria-selected="true" data-cat="hot">مشروبات ساخنة</button>
-      <button class="tab" role="tab" aria-selected="false" data-cat="cold">مشروبات باردة</button>
-      <button class="tab" role="tab" aria-selected="false" data-cat="dessert">حلويات</button>
-      <button class="tab" role="tab" aria-selected="false" data-cat="breakfast">فطار</button>
-    </div>
-
-    <!-- Hot drinks -->
-    <div class="menu-panel active" data-panel="hot">
-      <article class="menu-item reveal"><div><h3>إسبريسو</h3><p>شوت مركز من بن أرابيكا فاخر</p></div><span class="price">٤٥ ج.م</span></article>
-      <article class="menu-item reveal"><div><h3>قهوة تركي</h3><p>على الرمل، بالهيل أو سادة</p></div><span class="price">٤٠ ج.م</span></article>
-      <article class="menu-item reveal"><div><h3>كابتشينو</h3><p>رغوة حليب كريمية ورشة كاكاو</p></div><span class="price">٦٥ ج.م</span></article>
-      <article class="menu-item reveal"><div><h3>لاتيه</h3><p>إسبريسو وحليب مبخّر ولاتيه آرت</p></div><span class="price">٧٠ ج.م</span></article>
-      <article class="menu-item reveal"><div><h3>موكا</h3><p>إسبريسو وشوكولاتة بلجيكي وكريمة</p></div><span class="price">٧٥ ج.م</span></article>
-      <article class="menu-item reveal"><div><h3>شاي مغربي</h3><p>شاي أخضر بالنعناع الفريش</p></div><span class="price">٥٠ ج.م</span></article>
-    </div>
-
-    <!-- Cold drinks -->
-    <div class="menu-panel" data-panel="cold" hidden>
-      <article class="menu-item"><div><h3>آيس لاتيه</h3><p>إسبريسو وحليب بارد على التلج</p></div><span class="price">٧٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>آيس أمريكانو</h3><p>منعش ومركز، من غير سكر مضاف</p></div><span class="price">٦٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>فرابتشينو كراميل</h3><p>قهوة مخلوطة بالكراميل والكريمة</p></div><span class="price">٨٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>عصير برتقال فريش</h3><p>يُعصر عند الطلب، من غير سكر</p></div><span class="price">٥٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>ليمون نعناع</h3><p>الانتعاش الرسمي لأيام الصيف</p></div><span class="price">٥٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>ميلك شيك فانيليا</h3><p>آيس كريم طبيعي وحليب كامل الدسم</p></div><span class="price">٨٠ ج.م</span></article>
-    </div>
-
-    <!-- Desserts -->
-    <div class="menu-panel" data-panel="dessert" hidden>
-      <article class="menu-item"><div><h3>كنافة نابلسية</h3><p>بجبنة عكاوي وقطر خفيف وفستق</p></div><span class="price">٧٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>بسبوسة بالمكسرات</h3><p>طرية وذهبية، على الطريقة الشامية</p></div><span class="price">٥٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>أم علي</h3><p>سخنة من الفرن بالمكسرات والقشطة</p></div><span class="price">٦٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>تشيز كيك</h3><p>بصوص التوت أو الكراميل المملح</p></div><span class="price">٧٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>براونيز</h3><p>شوكولاتة غامقة، يتقدم مع آيس كريم</p></div><span class="price">٦٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>تيراميسو</h3><p>الوصفة الإيطالية الأصلية بالماسكاربوني</p></div><span class="price">٨٠ ج.م</span></article>
-    </div>
-
-    <!-- Breakfast -->
-    <div class="menu-panel" data-panel="breakfast" hidden>
-      <article class="menu-item"><div><h3>فطار شرقي كامل</h3><p>فول وطعمية وبيض وجبنة وعيش بلدي</p></div><span class="price">١٢٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>فول وطعمية</h3><p>فول بالزيت الحار وطعمية مقرمشة وسلطة</p></div><span class="price">٦٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>أومليت</h3><p>بيض بالخضار أو الجبنة، مع توست</p></div><span class="price">٥٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>بان كيك بالعسل</h3><p>٣ طبقات هشة بعسل النحل والفواكه</p></div><span class="price">٧٠ ج.م</span></article>
-      <article class="menu-item"><div><h3>كرواسون</h3><p>بالزبدة أو بالجبنة، يخبز طازج يوميًا</p></div><span class="price">٤٥ ج.م</span></article>
-      <article class="menu-item"><div><h3>توست أفوكادو</h3><p>أفوكادو وبيض مسلوق وبذور على توست أسمر</p></div><span class="price">٨٥ ج.م</span></article>
-    </div>
-
-    <div class="menu-cta reveal">
-      <p>جاهز تطلب؟ ابعتلنا طلبك واتساب وهيجهز قبل ما توصل.</p>
-      <a class="btn btn-whatsapp" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88" target="_blank" rel="noopener">اطلب دلوقتي</a>
+    <div class="menu-tabs" id="menuTabs"></div>
+    <div id="menuPanels"></div>
+    <p class="menu-note">كل الأسعار بالجنيه المصري وتشمل الضريبة.</p>
+    <div class="menu-cta">
+      <a class="btn btn-whatsapp" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          اسأل واتساب</a>
     </div>
   </div>
 </section>
@@ -166,7 +124,7 @@
 <section class="section gallery-section" id="gallery">
   <div class="container">
     <div class="section-head reveal">
-      <span class="section-tag">معرض الصور</span>
+      <span class="section-tag"><span class="tag-text">معرض الصور</span></span>
       <h2>أجواء <span class="accent">ليالي</span></h2>
       <p>لمحة من قهوتنا وحلوياتنا وقعداتنا.</p>
     </div>
@@ -181,35 +139,17 @@
   </div>
 </section>
 
-<!-- ===== Testimonials ===== -->
+<!-- ===== Reviews ===== -->
 <section class="section reviews-section" id="reviews">
   <div class="container">
     <div class="section-head reveal">
-      <span class="section-tag">آراء عملائنا</span>
+      <span class="section-tag"><span class="tag-text">آراء عملائنا</span></span>
       <h2>ناس جرّبت <span class="accent">ليالي</span></h2>
     </div>
     <div class="reviews-grid">
-      <article class="review-card reveal">
-        <div class="stars" aria-label="٥ من ٥ نجوم">
-          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        </div>
-        <p>"أحلى كابتشينو ذقته في مدينة نصر، والمكان هادي ومناسب جدًا للشغل. بقي مكتبي التاني فعلًا."</p>
-        <footer><strong>أحمد سمير</strong><span>مهندس برمجيات</span></footer>
-      </article>
-      <article class="review-card reveal">
-        <div class="stars" aria-label="٥ من ٥ نجوم">
-          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        </div>
-        <p>"الكنافة النابلسية عندهم حكاية تانية، بتتفكك في البُق وطعم الجبنة مظبوط. والطلب بالواتساب وفّر عليّ وقت كتير."</p>
-        <footer><strong>سارة محمود</strong><span>طبيبة أسنان</span></footer>
-      </article>
-      <article class="review-card reveal">
-        <div class="stars stars-4" aria-label="٤ من ٥ نجوم">
-          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24" class="star-empty"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        </div>
-        <p>"الفطار الشرقي عندهم يستاهل التجربة، والأسعار معقولة جدًا مقارنة بالجودة. بس المكان بيبقى زحمة شوية يوم الجمعة."</p>
-        <footer><strong>كريم عبد الله</strong><span>مصمم جرافيك</span></footer>
-      </article>
+      <article class="review-card reveal"><div class="stars" aria-label="٥ من ٥ نجوم"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><p>"أحلى كابتشينو ذقته في مدينة نصر، والمكان هادي ومناسب جدًا للشغل. بقي مكتبي التاني فعلًا."</p><footer><strong>أحمد سمير</strong><span>مهندس برمجيات</span></footer></article>
+      <article class="review-card reveal"><div class="stars" aria-label="٥ من ٥ نجوم"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><p>"الكنافة النابلسية عندهم حكاية تانية، بتتفكك في البُق وطعم الجبنة مظبوط. والطلب بالواتساب وفّر عليّ وقت كتير."</p><footer><strong>سارة محمود</strong><span>طبيبة أسنان</span></footer></article>
+      <article class="review-card reveal"><div class="stars stars-4" aria-label="٤ من ٥ نجوم"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg><svg viewBox="0 0 24 24" class="star-empty"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><p>"الفطار الشرقي عندهم يستاهل التجربة، والأسعار معقولة جدًا مقارنة بالجودة. بس المكان بيبقى زحمة شوية يوم الجمعة."</p><footer><strong>كريم عبد الله</strong><span>مصمم جرافيك</span></footer></article>
     </div>
   </div>
 </section>
@@ -218,7 +158,7 @@
 <section class="section contact-section" id="contact">
   <div class="container">
     <div class="section-head reveal">
-      <span class="section-tag">تواصل معنا</span>
+      <span class="section-tag"><span class="tag-text">تواصل معنا</span></span>
       <h2>زورنا في <span class="accent">ليالي</span></h2>
     </div>
     <div class="contact-grid">
@@ -227,21 +167,18 @@
           <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
           <div><h3>مواعيد العمل</h3><p>يوميًا: ٨ صباحًا – ١٢ منتصف الليل</p></div>
         </div>
-        <div class="info-card">
+        <a class="info-card" href="https://www.google.com/maps/search/?api=1&query=Mostafa+El+Nahas+Street,+Nasr+City,+Cairo" target="_blank" rel="noopener">
           <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
           <div><h3>العنوان</h3><p>١٥ شارع مصطفى النحاس، مدينة نصر، القاهرة</p></div>
-        </div>
-        <div class="info-card">
+        </a>
+        <a class="info-card" href="tel:+201001234567">
           <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-          <div><h3>الهاتف والواتساب</h3><p><a href="tel:+201001234567" dir="ltr">0100 123 4567</a></p></div>
-        </div>
-        <a class="btn btn-whatsapp btn-block" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1" target="_blank" rel="noopener">كلمنا واتساب</a>
+          <div><h3>الهاتف والواتساب</h3><p><span dir="ltr">0100 123 4567</span></p></div>
+        </a>
+        <a class="btn btn-whatsapp btn-block" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          كلمنا واتساب</a>
       </div>
-      <div class="map-wrap reveal">
-        <iframe title="موقع كافيه ليالي على الخريطة — مدينة نصر" src="https://www.google.com/maps?q=Mostafa%20El%20Nahas%20St%2C%20Nasr%20City%2C%20Cairo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-    </div>
-  </div>
+</div>
 </section>
 
 <!-- ===== Footer ===== -->
@@ -272,15 +209,12 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="container">© 2026 كافيه ليالي — كل الحقوق محفوظة</div>
+    <div class="container">© 2026 كافيه ليالي — كل الحقوق محفوظة · موقع تجريبي للعرض فقط</div>
   </div>
 </footer>
 
-<!-- ===== Floating WhatsApp ===== -->
-<a class="wa-float" href="https://wa.me/201001234567?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener" aria-label="اطلب عبر واتساب">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-</a>
-
+<div class="nav-overlay" id="navOverlay"></div>
+<button class="to-top" id="toTop" aria-label="اطلع لفوق"><svg class="to-top-ring" viewBox="0 0 52 52"><defs><linearGradient id="bttGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0A83F"/><stop offset="1" stop-color="#A96F1F"/></linearGradient></defs><circle cx="26" cy="26" r="23" fill="none" stroke="#efe3cc" stroke-width="3"/><circle id="bttRing" cx="26" cy="26" r="23" fill="none" stroke="url(#bttGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="144.5"/></svg><svg class="to-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script src="script.js"></script>
 </body>
 </html>

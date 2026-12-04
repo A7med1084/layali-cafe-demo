@@ -1,5 +1,5 @@
 /* ============================================================
-   كافيه ليالي — Demo / Master Template
+   كافيه ليالي — Layali Café demo (same design system as the NOA build)
    Re-skin per client: change ONLY the variables in :root
    (brand colors, font) + the content in index.html.
    ============================================================ */
@@ -164,7 +164,7 @@ a{text-decoration:none;color:inherit}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .gallery-item{
   border-radius:var(--radius);overflow:hidden;background:var(--cream-dark);
-  aspect-ratio:4/3;box-shadow:0 4px 14px rgba(43,26,18,.06);
+  aspect-ratio:4/3;box-shadow:0 4px 14px rgba(28,25,23,.06);
 }
 .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
 .gallery-item:hover img{transform:scale(1.06)}
@@ -180,7 +180,7 @@ a{text-decoration:none;color:inherit}
 .review-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .stars{display:flex;gap:2px}
 .stars svg{width:19px;height:19px;fill:var(--caramel)}
-.stars svg.star-empty{fill:#ddd0ba}
+.stars svg.star-empty{fill:#e7ddd0}
 .review-card p{color:var(--ink);flex:1}
 .review-card footer{display:flex;flex-direction:column}
 .review-card footer strong{color:var(--brown-900)}
@@ -205,11 +205,11 @@ a{text-decoration:none;color:inherit}
 .map-wrap iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
 
 /* ---------- Footer ---------- */
-.footer{background:var(--brown-900);color:#e9dcc8;margin-top:0}
+.footer{background:var(--brown-900);color:#e8e2da;margin-top:0}
 .footer-inner{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding:3rem 0 2.2rem}
 .footer .brand-name{font-size:1.4rem;font-weight:900;color:#fff}
 .footer .brand-name em{font-style:normal;color:var(--caramel)}
-.footer-brand p{color:#c9b797;margin:.6rem 0 1.1rem;max-width:20rem}
+.footer-brand p{color:#b8afa5;margin:.6rem 0 1.1rem;max-width:20rem}
 .socials{display:flex;gap:.6rem}
 .socials a{
   width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
@@ -219,10 +219,10 @@ a{text-decoration:none;color:inherit}
 .socials svg{width:19px;height:19px}
 .footer h3{color:#fff;font-size:1.05rem;margin-bottom:.9rem}
 .footer-links{display:flex;flex-direction:column;gap:.45rem}
-.footer-links a,.footer-info a{color:#e9dcc8;transition:.2s}
+.footer-links a,.footer-info a{color:#e8e2da;transition:.2s}
 .footer-links a:hover,.footer-info a:hover{color:var(--caramel)}
-.footer-info p{margin-bottom:.45rem;color:#c9b797}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1rem 0;text-align:center;font-size:.9rem;color:#c9b797}
+.footer-info p{margin-bottom:.45rem;color:#b8afa5}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1rem 0;text-align:center;font-size:.9rem;color:#b8afa5}
 
 /* ---------- Floating WhatsApp (bottom-left) ---------- */
 .wa-float{
@@ -268,4 +268,213 @@ a{text-decoration:none;color:inherit}
   .nav-toggle{display:flex}
   .hero{padding:2rem 0 2.6rem}
   .section{padding:3rem 0}
+}
+
+/* ---------- Bilingual menu names + review text ---------- */
+.menu-item h3 .ar-name{color:var(--caramel-dark);font-size:.85em;font-weight:800}
+.review-card p[dir="auto"]{text-align:start}
+
+/* ===== Round 3: place-vibe palette, bilingual heads, menu photos ===== */
+:root{
+  --cream:#FAF5EC;
+  --cream-dark:#F1E7D6;
+  --caramel:#C98A2D;
+  --caramel-dark:#A96F1F;
+  --brown-900:#2B1A12;
+  --line:#E7DAC4;
+}
+.header{background:rgba(250,245,236,.94)}
+.en-sub{display:block;margin-top:.35rem;font-size:.78rem;font-weight:700;letter-spacing:.34em;color:var(--caramel)}
+.hero-en{font-style:italic;color:var(--muted);letter-spacing:.03em;margin-top:-.4rem}
+.menu-panel{display:grid;grid-template-columns:1fr 290px;gap:1.4rem 2.4rem;align-items:stretch;max-width:1040px}
+.menu-items{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.2rem;align-content:start}
+.menu-photo{border-radius:var(--radius);overflow:hidden;min-height:300px}
+.menu-photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:900px){
+  .menu-panel{grid-template-columns:1fr}
+  .menu-photo{height:230px;min-height:0;order:-1}
+}
+@media (max-width:640px){
+  .menu-items{grid-template-columns:1fr}
+}
+
+/* ===== Round 4: bilingual labels ===== */
+.en-line{display:block;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:.18rem}
+.tab small{display:block;font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.55;margin-top:.12rem}
+.nav-en{display:block;font-size:.6rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.5}
+.hero-en-line{text-align:center;margin-top:.55rem}
+
+/* ===== Language switch (Adwaty-style) ===== */
+.lang-switch{font-weight:800;font-size:.85rem;color:var(--brown-900);border:1.5px solid var(--line);background:#fff;padding:.42rem .8rem;border-radius:999px;text-decoration:none}
+.lang-switch:hover{border-color:var(--caramel);color:var(--caramel-dark)}
+
+.hero-quote{margin:1.2rem 0 1.7rem;font-size:clamp(1.02rem,4.4vw,1.3rem);font-weight:800;letter-spacing:.16em;line-height:1.65;color:var(--ink);text-transform:uppercase}
+
+/* ===== Full Google menu (16 categories) ===== */
+.menu-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:.5rem;scrollbar-width:thin}
+.menu-tabs .tab{flex:0 0 auto}
+.menu-panel{display:block;max-width:1100px;margin-inline:auto}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mi{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;align-items:flex-start}
+.mi-img{width:92px;height:92px;flex:0 0 92px;object-fit:cover;border-radius:12px}
+.mi-body{flex:1;min-width:0}
+.mi-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.mi-top h4{font-size:.98rem;line-height:1.3;text-align:start}
+.mi-price{font-weight:800;color:var(--caramel-dark);white-space:nowrap;font-size:.95rem}
+.mi-body p{color:var(--muted);font-size:.86rem;line-height:1.55;margin-top:.25rem}
+.menu-note{text-align:center;color:var(--muted);margin-top:1.4rem;font-size:.92rem}
+.menu-cta{text-align:center;margin-top:.8rem}
+@media (max-width:760px){.menu-list{grid-template-columns:1fr}}
+
+/* ===== Harmony pass (round 7) ===== */
+.btn-whatsapp{background:var(--brown-700);color:#fff}
+.btn-whatsapp:hover{background:var(--brown-900)}
+.btn-whatsapp svg{width:20px;height:20px;flex:0 0 auto}
+.features{padding:4rem 0 1rem}
+.reviews-section{background:#fff}
+.review-card{background:var(--cream)}
+.hero-badge{white-space:nowrap}
+.hero-quote{text-align:center;margin:1.4rem auto .4rem;max-width:22rem;border-block:1px solid var(--line);padding:1.1rem 0}
+@media (max-width:760px){.features{padding:3rem 0 .5rem}}
+
+/* ===== Round 8: quote per language ===== */
+.hero-quote[dir="rtl"]{letter-spacing:0;text-transform:none}
+html[dir="ltr"] .hero-quote{text-align:left;margin:1.2rem 0 1.7rem;max-width:none;border:none;padding:0}
+
+/* ===== Round 8b: Arabic quote right-aligned ===== */
+.hero-quote[dir="rtl"]{text-align:right;margin:1.2rem 0 1.7rem;max-width:none;border:none;padding:0}
+
+/* ===== Themed scrollbars, portfolio-style (round 9) ===== */
+html{scrollbar-width:thin;scrollbar-color:var(--caramel) var(--cream-dark)}
+::-webkit-scrollbar{width:10px;height:8px}
+::-webkit-scrollbar-track{background:var(--cream-dark)}
+::-webkit-scrollbar-thumb{background:linear-gradient(90deg,var(--caramel-dark) 0%,var(--caramel) 35%,#7a5a43 50%,var(--caramel) 65%,var(--caramel-dark) 100%);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(90deg,var(--caramel) 0%,#7a5a43 50%,var(--caramel) 100%)}
+.menu-tabs{scrollbar-color:var(--caramel) transparent}
+.menu-tabs::-webkit-scrollbar{height:6px}
+.menu-tabs::-webkit-scrollbar-track{background:transparent}
+.menu-tabs::-webkit-scrollbar-thumb{background:var(--caramel);border-radius:99px}
+
+/* ===== Round 10: no map embed — address & phone are links ===== */
+.contact-grid{grid-template-columns:1fr;max-width:640px;margin-inline:auto}
+.info-card a{color:var(--caramel-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* ===== Round 11: whole info cards are links ===== */
+a.info-card{text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+a.info-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--caramel)}
+a.info-card p{color:var(--muted);font-weight:400;text-decoration:none}
+
+/* ===== Back-to-top button (round 12) ===== */
+.to-top{position:fixed;bottom:20px;inset-inline-end:20px;z-index:900;width:46px;height:46px;border:none;border-radius:50%;background:var(--brown-700);color:var(--cream);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease,visibility .25s,background .2s}
+.to-top svg{width:22px;height:22px}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--caramel-dark)}
+
+/* ===== Smart header: hide on scroll down, show on scroll up (round 13) ===== */
+.header{transition:transform .3s ease}
+.header.hide{transform:translateY(-100%)}
+
+/* ===== Back-to-top: Adwaty-style progress ring (round 14) ===== */
+.to-top{width:52px;height:52px;background:#fff;color:var(--brown-700);box-shadow:0 6px 20px rgba(62,42,31,.22)}
+.to-top:hover{background:#fff}
+.to-top svg.to-top-ring{position:absolute;inset:0;width:52px;height:52px;transform:rotate(-90deg)}
+.to-top svg.to-top-arrow{width:20px;height:20px;position:relative}
+
+/* ===== Round 16: mobile nav = floating sidebar like Ahmed's portfolio ===== */
+@media (max-width:640px){
+  .nav{
+    display:flex;position:fixed;top:12px;inset-inline-end:12px;inset-inline-start:auto;
+    width:clamp(200px,55vw,260px);height:calc(100dvh - 24px);
+    background:var(--cream);border:1px solid var(--line);border-radius:22px;
+    box-shadow:0 18px 45px rgb(62 42 31 / .28);
+    flex-direction:column;gap:6px;padding:5.4rem 1rem 1rem;
+    z-index:1000;visibility:hidden;transition:transform .45s ease,visibility .45s;
+  }
+  html[dir="rtl"] .nav{transform:translateX(-115%)}
+  html[dir="ltr"] .nav{transform:translateX(115%)}
+  html[dir="rtl"] .nav.open, html[dir="ltr"] .nav.open{transform:translateX(0);visibility:visible}
+  .nav a{padding:.8rem 1rem;border-bottom:0;border-radius:12px;font-size:1.02rem}
+  .nav a:hover{background:var(--cream-dark)}
+  .nav-toggle{position:relative;z-index:1001}
+}
+
+/* ===== Round 17: mobile nav = Adwaty-style edge drawer + overlay + scroll lock ===== */
+.nav-overlay{position:fixed;inset:0;background:rgba(28,25,23,.55);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;z-index:40}
+body.nav-open .nav-overlay{opacity:1;visibility:visible}
+body.nav-open{overflow:hidden}
+@media (max-width:640px){
+  .nav{
+    top:0;inset-inline-end:0;height:100dvh;width:min(300px,82vw);
+    background:var(--brown-900);border:0;border-radius:0;
+    box-shadow:0 0 24px rgb(0 0 0 / .35);
+    padding:84px 16px 16px;gap:6px;overflow-y:auto;
+    transition:transform .35s ease,visibility .35s;
+  }
+  .nav a{color:var(--cream);padding:13px 14px;font-size:1.05rem;border-radius:12px}
+  .nav a:hover{background:rgba(250,245,236,.09);color:var(--cream)}
+  body.nav-open .nav{transform:translateX(0);visibility:visible}
+}
+body.nav-open .nav-toggle span{background:var(--cream)}
+
+/* ===== Round 19: distinctive section headings ===== */
+.section-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid #D9C3A5;background:#F3E7D3;color:var(--caramel-dark);
+  letter-spacing:.01em;padding:.32rem 1rem;
+}
+.section-tag::before{
+  content:"";width:9px;height:12px;flex:none;transform:rotate(18deg);
+  background:#A97C50;border-radius:50%;
+  box-shadow:inset -2px 0 0 #6E4F30;
+}
+.section-head h2{position:relative;padding-bottom:1.15rem}
+.section-head h2::after{
+  content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);
+  width:128px;height:14px;background-repeat:no-repeat;background-position:center;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='14' viewBox='0 0 128 14'%3E%3Cline x1='2' y1='7' x2='50' y2='7' stroke='%23C8A165' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='78' y1='7' x2='126' y2='7' stroke='%23C8A165' stroke-width='2' stroke-linecap='round'/%3E%3Cg transform='translate(64 7) rotate(18)'%3E%3Cellipse rx='5.5' ry='7' fill='%23A97C50'/%3E%3Cpath d='M0 -6.5 C -2.6 -2.5, 2.6 2.5, 0 6.5' fill='none' stroke='%233E2A1F' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E");
+}
+.section-head p{margin-top:.55rem}
+
+/* ===== Round 20: bigger section headings ===== */
+.section-head h2{font-size:clamp(2.05rem,5.5vw,2.9rem)}
+.section-tag{font-size:.92rem;padding:.38rem 1.1rem}
+.section-head p{font-size:1.03rem}
+
+/* ===== Round 21: tag word sits dead-center in its capsule ===== */
+.section-tag{position:relative;padding:.38rem 1.5rem}
+.section-tag::before{position:absolute;inset-inline-start:.62rem;top:50%;margin-top:-6px}
+
+/* ===== Round 22: bean exactly on the text line + divider hugs the title ===== */
+.section-tag::before{top:50%;margin-top:0;transform:translateY(-50%) rotate(18deg)}
+.section-head h2{line-height:1.15;padding-bottom:.55rem}
+
+/* ===== Round 23: small gap between title and divider ===== */
+.section-head h2{padding-bottom:.9rem}
+
+/* ===== Round 24: bean + word = one centered unit in the capsule ===== */
+.section-tag{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;line-height:1;padding:.55rem 1.15rem}
+.section-tag::before{position:static;transform:rotate(18deg);margin:0;top:auto;inset-inline-start:auto}
+
+/* ===== Round 25: tag word wrapped in its own span ===== */
+.section-tag .tag-text{display:inline-block;line-height:1}
+
+/* ===== Round 26: slightly bigger tag capsule + a gap under it ===== */
+.section-tag{font-size:1.05rem;padding:.62rem 1.3rem;margin-bottom:1.15rem}
+.section-tag::before{width:11px;height:14px}
+
+/* ===== Round 27: narrower mobile drawer ===== */
+@media (max-width:640px){ .nav{width:min(260px,74vw)} }
+
+/* ===== Round 28: tag-text margin-top ===== */
+.section-tag .tag-text{margin-top:5px}
+
+/* ===== Round 29: clip horizontal overflow at the root (closed drawer must not widen the page) ===== */
+html{overflow-x:hidden;overflow-x:clip}
+body{overflow-x:clip}
+
+/* ===== Round 31: desktop nav overlays the header bar from body level ===== */
+@media (min-width:641px){
+  .nav{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(1140px,100%);height:68px;align-items:center;justify-content:center;z-index:60;pointer-events:none;transition:transform .3s ease}
+  .nav a{pointer-events:auto}
+  body:has(.header.hide) .nav{transform:translate(-50%,-110%)}
 }
