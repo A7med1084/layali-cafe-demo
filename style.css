@@ -478,3 +478,7 @@ body{overflow-x:clip}
   .nav a{pointer-events:auto}
   body:has(.header.hide) .nav{transform:translate(-50%,-110%)}
 }
+
+/* Drawer open: pin the header so the toggle (X) stays visible and clickable above the drawer */
+body.nav-open .header{position:fixed;top:0;left:0;right:0;z-index:1002;transform:none;background:transparent;border-bottom-color:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+body.nav-open .header .brand,body.nav-open .header .lang-switch{visibility:hidden}
